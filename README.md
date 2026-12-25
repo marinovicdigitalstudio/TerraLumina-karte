@@ -1,9 +1,9 @@
-# Terra Lumina – karte država
+# Candle Atlas – karte država
 
-Paketi oštrih karata država za igru **Terra Lumina** (Istraživač). Igra ih preuzima tek kad igrač prvi put odabere državu.
+Paketi oštrih karata država za igru **Candle Atlas** (Istraživač). Igra ih preuzima tek kad igrač prvi put odabere državu.
 Datoteke su u izdanjima (Releases), npr. `karta_hr.pck`.
 
-Map packs for the game Terra Lumina (Explorer mode), downloaded on demand.
+Map packs for the game Candle Atlas (Explorer mode), downloaded on demand.
 
 ## Izvori i licence / Sources and licences
 
